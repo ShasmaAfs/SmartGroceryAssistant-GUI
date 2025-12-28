@@ -1,0 +1,21 @@
+{
+  "$schema": "https://json.schemastore.org/tasks.json",
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Install requirements",
+      "type": "shell",
+      "command": "pip",
+      "args": ["install", "-r", "requirements.txt"],
+      "problemMatcher": []
+    },
+    {
+      "label": "Run GUI",
+      "type": "shell",
+      "command": "python",
+      "args": ["-m", "gui.app"],
+      "options": { "env": { "PYTHONPATH": "${workspaceFolder}/src" } },
+      "problemMatcher": []
+    }
+  ]
+}

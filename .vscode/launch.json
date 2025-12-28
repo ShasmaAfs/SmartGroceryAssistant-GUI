@@ -1,0 +1,14 @@
+{
+  "$schema": "https://json.schemastore.org/launch.json",
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Run GUI (PySide6)",
+      "type": "python",
+      "request": "launch",
+      "module": "gui.app",
+      "env": { "PYTHONPATH": "${workspaceFolder}/src" },
+      "console": "integratedTerminal"
+    }
+  ]
+}
